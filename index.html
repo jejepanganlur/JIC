@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JIC Serang | Cabang Resmi JIC Indonesia — Kerja & Pelatihan Jepang</title>
+  <meta name="description" content="JIC Serang cabang resmi JIC Indonesia di Kota Serang, Banten. Fokus pada Kerja Resmi (SSW / Tokuteiginou), Pelatihan Kerja / Magang (update Ikusei Shuro 2027), dan Kelas Bahasa Jepang dari nol." />
+  <meta property="og:title" content="JIC Serang | Cabang Resmi JIC Indonesia — Kerja & Pelatihan Jepang" />
+  <meta property="og:description" content="JIC Serang cabang resmi JIC Indonesia di Kota Serang, Banten. Fokus pada Kerja Resmi (SSW / Tokuteiginou), Pelatihan Kerja / Magang (update Ikusei Shuro 2027), dan Kelas Bahasa Jepang dari nol." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Beranda JIC Serang">
+        <img src="assets/img/logo-jic-serang.png" alt="Japan Interstudy Center Serang" class="brand-logo" />
+      </a>
+
+      <ul class="desktop-nav" aria-label="Navigasi utama">
+        <li class="nav-item">
+          <button type="button" class="nav-trigger">
+            Profil
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="index.html#tentang"><strong>Tentang JIC Serang</strong><span>Visi, Misi &amp; Profil Cabang</span></a>
+            <a href="index.html#legalitas"><strong>Legalitas Pusat</strong><span>Izin Kemnaker &amp; OTIT JIC Indonesia</span></a>
+            <a href="index.html#kontak"><strong>Lokasi &amp; Kontak</strong><span>Panancangan, Kota Serang</span></a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <button type="button" class="nav-trigger">
+            Program
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="kerja.html"><strong>Kerja Resmi di Jepang</strong><span>Jalur SSW / Tokuteiginou</span></a>
+            <a href="magang.html"><strong>Pelatihan Kerja / Magang</strong><span>Ginou Jisshu &amp; Update Ikusei Shuro 2027</span></a>
+            <a href="kelas.html"><strong>Belajar Bahasa dari Nol</strong><span>Kelas Intensif &amp; Persiapan Ujian</span></a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <button type="button" class="nav-trigger">
+            Informasi
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="panduan.html"><strong>Panduan Jepang</strong><span>Gaji, Biaya Hidup &amp; Budaya Kerja</span></a>
+            <a href="panduan.html#kamus"><strong>Kamus Istilah Awam</strong><span>Arti CoE, MCU, SSW, Ikusei Shuro</span></a>
+            <a href="panduan.html#faq"><strong>Tanya Jawab (Q&amp;A)</strong><span>Hal paling sering ditanyakan</span></a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="syarat.html" class="nav-link">Ujian &amp; Syarat</a>
+        </li>
+        <li class="nav-item">
+          <a href="kelas.html" class="nav-link">Kelas Intensif</a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/6285977228782?text=Halo%20Admin%20JIC%20Serang%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20program%20ke%20Jepang." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Daftar / Konsultasi</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile">
+    <div class="drawer-head">
+      <div class="drawer-brand">
+        <img src="assets/img/logo-jic-serang-white.png" alt="Japan Interstudy Center Serang" class="brand-logo brand-logo-dark" />
+      </div>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Tutup menu">×</button>
+    </div>
+
+    <ul class="drawer-menu">
+      <li class="drawer-item">
+        <button type="button" class="drawer-trigger" aria-expanded="false">
+          Profil
+          <svg class="drawer-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+        <div class="drawer-sub">
+          <a href="index.html">Beranda</a>
+          <a href="index.html#tentang">Tentang &amp; Visi Misi</a>
+          <a href="index.html#legalitas">Legalitas Pusat</a>
+          <a href="index.html#kontak">Lokasi &amp; Kontak</a>
+        </div>
+      </li>
+      <li class="drawer-item">
+        <button type="button" class="drawer-trigger" aria-expanded="false">
+          Program
+          <svg class="drawer-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+        <div class="drawer-sub">
+          <a href="kerja.html">Kerja Resmi di Jepang (SSW)</a>
+          <a href="magang.html">Magang &amp; Ikusei Shuro 2027</a>
+          <a href="kelas.html">Belajar Bahasa dari Nol</a>
+        </div>
+      </li>
+      <li class="drawer-item">
+        <button type="button" class="drawer-trigger" aria-expanded="false">
+          Informasi
+          <svg class="drawer-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+        <div class="drawer-sub">
+          <a href="panduan.html">Panduan Jepang &amp; Biaya Hidup</a>
+          <a href="panduan.html#budaya">Budaya &amp; Etika Kerja</a>
+          <a href="panduan.html#kamus">Kamus Istilah Awam</a>
+          <a href="panduan.html#faq">Tanya Jawab (Q&amp;A)</a>
+        </div>
+      </li>
+      <li class="drawer-item">
+        <button type="button" class="drawer-trigger" aria-expanded="false">
+          Ujian &amp; Syarat
+          <svg class="drawer-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+        <div class="drawer-sub">
+          <a href="syarat.html">Daftar Ujian (JFT / JLPT / Skill)</a>
+          <a href="syarat.html#dokumen">Berkas &amp; Cek Kesehatan</a>
+          <a href="syarat.html#checklist">Checklist Persiapan Awal</a>
+        </div>
+      </li>
+      <li class="drawer-item">
+        <a href="kelas.html" class="drawer-direct">Kelas Intensif</a>
+      </li>
+    </ul>
+
+    <div class="drawer-foot">
+      <a href="https://wa.me/6285977228782?text=Halo%20Admin%20JIC%20Serang%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20program%20ke%20Jepang." target="_blank" rel="noopener noreferrer" class="btn btn-wa" style="width:100%;">Konsultasi Gratis (WA)</a>
+      <div class="drawer-meta">
+        Panancangan, Kec. Cipocok Jaya, Kota Serang<br />
+        Senin–Jumat, 08.00–17.00 WIB
+      </div>
+    </div>
+  </aside>
+
+    <main>
+    <section class="hero-f10">
+      <div class="hero-fuji-band" aria-hidden="true"></div>
+      <div class="container hero-card-wrap">
+        <div class="hero-glass-card">
+          <div class="hero-pill-badge"><span class="dot"></span>LPK Resmi • Panancangan, Serang</div>
+          <h1>Raih Karir &amp; Masa Depan<br />di <span>Jepang</span></h1>
+          <p class="hero-sub">Bimbingan bahasa dari nol, Kerja Resmi (SSW), dan Pelatihan Kerja / Magang (update Ikusei Shuro 2027).</p>
+          <div class="hero-f10-cta">
+            <a href="https://wa.me/6285977228782?text=Halo%20Admin%20JIC%20Serang%2C%20saya%20ingin%20konsultasi%20gratis." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-pill">Mulai Konsultasi <span aria-hidden="true">→</span></a>
+            <a href="#program" class="btn btn-outline btn-pill">Lihat Program</a>
+          </div>
+          <div class="hero-f10-trust">
+            <span class="trust-check" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            <span><strong>1.000+</strong> Peserta Pusat • OTIT IDN000485</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Unggulan: Bento Grid 2x2 ala F2 / Opsi B -->
+    <section class="section-sm section-program-b" id="program">
+      <div class="container">
+        <div class="section-head-left reveal">
+          <h2>Program Unggulan</h2>
+          <p>Pilih jalur suksesmu ke Negeri Sakura</p>
+        </div>
+
+        <div class="bento-grid reveal">
+          <a href="kerja.html" class="bento-card crimson-top">
+            <div class="bento-icon crimson" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2.5"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            </div>
+            <h3>Kerja Resmi (SSW)</h3>
+            <p>Kerja profesional (Caregiver, Hotel, Restoran)</p>
+            <span class="bento-chip crimson">SSW / TG</span>
+          </a>
+
+          <a href="#legalitas" class="bento-card navy-top">
+            <div class="bento-icon navy" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+            </div>
+            <h3>1.000+ Peserta</h3>
+            <p>Data pusat sejak 2013 • 65,4% lulus N4</p>
+            <span class="bento-chip navy">Data Pusat</span>
+          </a>
+
+          <a href="magang.html" class="bento-card amber-top">
+            <div class="bento-icon amber" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            </div>
+            <h3>Magang &amp; Ikusei Shuro</h3>
+            <p>Pelatihan 3–5 thn &amp; aturan baru 2027</p>
+            <span class="bento-chip amber">Update 2027</span>
+          </a>
+
+          <a href="kelas.html" class="bento-card teal-top">
+            <div class="bento-icon teal" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            </div>
+            <h3>Kelas Bahasa dari Nol</h3>
+            <p>Persiapan intensif JFT A2 / JLPT N4</p>
+            <span class="bento-chip teal">Pemula</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Langkah Menuju Jepang (Connected Horizontal Strip) -->
+    <section class="section-sm section-roadmap-b" id="alur">
+      <div class="container">
+        <div class="roadmap-head reveal">
+          <h2>4 Langkah Menuju Jepang</h2>
+          <div class="rm-dots" aria-hidden="true">
+            <span class="active"></span>
+            <span class="ring"></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+        <div class="roadmap-track reveal">
+          <div class="rm-card">
+            <div class="rm-node"><span class="rm-num crimson">01</span></div>
+            <h4>Daftar &amp; Konsultasi</h4>
+            <p>Cek syarat &amp; pilih jalur sesuai minat.</p>
+          </div>
+          <div class="rm-card">
+            <div class="rm-node"><span class="rm-num crimson">02</span></div>
+            <h4>Diklat Intensif</h4>
+            <p>Bahasa dasar &amp; budaya kerja Jepang.</p>
+          </div>
+          <div class="rm-card">
+            <div class="rm-node"><span class="rm-num crimson-deep">03</span></div>
+            <h4>Job Matching</h4>
+            <p>Wawancara resmi perusahaan Jepang.</p>
+          </div>
+          <div class="rm-card">
+            <div class="rm-node"><span class="rm-num navy">04</span></div>
+            <h4>Visa &amp; Terbang</h4>
+            <p>MCU, CoE, visa &amp; penempatan kerja.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabel Perbandingan Cepat -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow navy">Biar Tidak Bingung</span>
+          <h2>Beda Magang Lama, Aturan Baru 2027 &amp; Kerja Resmi</h2>
+          <p>Perbandingan singkat menggunakan bahasa sederhana agar Anda langsung tahu jalur mana yang paling cocok.</p>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Hal Penting</th>
+                <th>Magang Lama<br /><small style="font-weight:500;opacity:0.85;">(Ginou Jisshu)</small></th>
+                <th>Aturan Baru 2027<br /><small style="font-weight:500;opacity:0.85;">(Ikusei Shuro)</small></th>
+                <th>Kerja Resmi<br /><small style="font-weight:500;opacity:0.85;">(SSW / Tokuteiginou)</small></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Status &amp; Tujuan</th>
+                <td>Transfer keterampilan &amp; pelatihan kerja</td>
+                <td>Pekerja sambil dilatih menuju level SSW 1</td>
+                <td>Pekerja profesional di bidang kekurangan tenaga</td>
+              </tr>
+              <tr>
+                <th>Mulai Berlaku</th>
+                <td>Penerimaan baru berakhir pada 2027</td>
+                <td>Dijadwalkan mulai <strong>1 April 2027</strong></td>
+                <td>Sudah aktif &amp; terus berjalan</td>
+              </tr>
+              <tr>
+                <th>Lama Tinggal</th>
+                <td>Kontrak umum 1, 3, hingga 5 tahun</td>
+                <td>Prinsip <strong>3 tahun</strong> (lanjut ke SSW 1)</td>
+                <td>SSW 1: maks. 5 tahun • SSW 2: tanpa batas</td>
+              </tr>
+              <tr>
+                <th>Pindah Perusahaan</th>
+                <td>Sangat terbatas (umumnya tidak boleh)</td>
+                <td>Boleh legal setelah 1–2 tahun (bidang sama)</td>
+                <td>Boleh pindah dalam bidang yang sama</td>
+              </tr>
+              <tr>
+                <th>Bawa Keluarga</th>
+                <td>Tidak diperbolehkan</td>
+                <td>Tidak diperbolehkan</td>
+                <td>SSW 1: Belum • SSW 2: <strong>Boleh</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="margin-top:24px;" class="update-banner reveal">
+          <div>
+            <h3>Ingin tahu apakah Anda lebih cocok ikut jalur SSW atau Ikusei Shuro?</h3>
+            <p>Cek syarat ujian, daftar berkas, serta penjelasan istilah penting dalam bahasa awam sebelum memutuskan.</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="syarat.html" class="btn btn-navy btn-sm">Cek Ujian &amp; Syarat</a>
+            <a href="panduan.html" class="btn btn-outline btn-sm">Baca Panduan Jepang</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ringkasan Cepat: Syarat & Bidang Kerja (Minimalis) -->
+    <section class="section-sm section-minimal" id="ringkasan">
+      <div class="container">
+        <div class="section-head-left reveal">
+          <h2>Ringkasan Syarat &amp; Bidang Kerja</h2>
+          <p>Inti persyaratan sebelum memilih jalur—lengkap tapi ringkas.</p>
+        </div>
+        <div class="mini-info-grid reveal">
+          <div class="mini-info-card">
+            <div class="mini-info-top">
+              <h3>Kerja Resmi (SSW)</h3>
+              <span class="bento-chip crimson">Tokuteiginou</span>
+            </div>
+            <ul class="mini-list">
+              <li><strong>Usia:</strong> Minimal 18 tahun</li>
+              <li><strong>Bahasa:</strong> JFT-Basic A2 atau JLPT N4</li>
+              <li><strong>Skill:</strong> Sertifikat ujian bidang (eks-Magang No. 2 terkait bebas ujian)</li>
+              <li><strong>Bidang aktif:</strong> Perhotelan, Restoran, Housekeeping, Caregiver, Pengolahan Makanan</li>
+              <li><strong>Update 2026:</strong> Perluasan bertahap ke 19 bidang kerja</li>
+            </ul>
+            <a href="kerja.html" class="mini-link">Detail jalur SSW →</a>
+          </div>
+
+          <div class="mini-info-card">
+            <div class="mini-info-top">
+              <h3>Magang &amp; Ikusei Shuro</h3>
+              <span class="bento-chip amber">Update 2027</span>
+            </div>
+            <ul class="mini-list">
+              <li><strong>Usia:</strong> 18–28 tahun, min. SMA/SMK (Paket diterima)</li>
+              <li><strong>Bahasa:</strong> Target N4 / 50 bab buku JIC</li>
+              <li><strong>Kesehatan:</strong> Lolos MCU &amp; psikotes, bebas TBC &lt; 1 thn, tanpa tato/tindik</li>
+              <li><strong>Bidang:</strong> Konstruksi &amp; Perawat Lansia (Caregiver)</li>
+              <li><strong>Aturan baru:</strong> Ikusei Shuro berlaku 1 April 2027 (durasi 3 thn)</li>
+            </ul>
+            <a href="magang.html" class="mini-link">Info Ikusei Shuro 2027 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Singkat (Minimalis Akordeon) -->
+    <section class="section-sm section-alt" id="faq">
+      <div class="container">
+        <div class="section-head-left reveal">
+          <h2>Tanya Jawab Singkat</h2>
+          <p>Jawaban cepat untuk pertanyaan yang paling sering diajukan.</p>
+        </div>
+        <div class="faq-list mini-faq reveal">
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              Belum bisa bahasa Jepang sama sekali, apakah bisa daftar?
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">Bisa. Kelas dimulai dari nol—mulai huruf dasar, kosakata harian, target JFT-Basic A2 / JLPT N4, try out, hingga latihan wawancara (<em>mensetsu</em>).</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              Apa bedanya Magang Lama dengan Ikusei Shuro 2027?
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">Ikusei Shuro dijadwalkan berlaku 1 April 2027 menggantikan Ginou Jisshu. Durasi prinsip 3 tahun, berstatus pekerja sejak hari pertama, boleh pindah perusahaan legal di bidang yang sama setelah 1–2 tahun, dan mengarah ke SSW 1.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              Apakah mata minus atau berkacamata boleh ikut?
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">Pada jalur SSW umumnya diperbolehkan berkacamata selama hasil Medical Check-Up (MCU) dinyatakan sehat dan sesuai standar bidang kerja yang dipilih.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              Apakah JIC Serang resmi dan berizin?
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">Ya. JIC Serang adalah cabang resmi JIC Indonesia (berdiri 2013 di Yogyakarta) dengan izin Kemnaker RI <strong>2/1381/HK.03.01/VI/2024</strong> dan registrasi OTIT Jepang <strong>IDN000485</strong>.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              Kapan jam buka &amp; di mana alamat konsultasi?
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">Panancangan, Kec. Cipocok Jaya, Kota Serang, Banten 42118. Buka <strong>Senin–Jumat, 08.00–17.00 WIB</strong> (Sabtu–Minggu tutup). Bisa konsultasi gratis via WhatsApp 0859-7722-8782.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Info Lowongan & Berita Terbaru (Minimalis Dinamis) -->
+    <section class="section-sm section-minimal" id="info-terbaru">
+      <div class="container">
+        <div class="roadmap-head reveal">
+          <div>
+            <h2 style="margin-bottom:2px;">Lowongan &amp; Info Terbaru</h2>
+            <p style="font-size:0.86rem;color:#64748b;margin:0;">Otomatis dimuat dari <code>data/update.json</code> (slot contoh siap diganti).</p>
+          </div>
+          <a href="info.html" class="mini-link" style="white-space:nowrap;">Lihat Semua →</a>
+        </div>
+        <div class="update-grid reveal" id="homeJobs" style="margin-bottom:14px;"></div>
+        <div class="update-grid reveal" id="homeNews"></div>
+      </div>
+    </section>
+
+    <!-- Galeri -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow navy">Galeri Kegiatan</span>
+          <h2>Dokumentasi Kelas &amp; Latihan di JIC Serang</h2>
+          <p>Slot ini siap diisi foto asli kegiatan cabang. Pembaruan harian juga tersedia di Instagram &amp; TikTok resmi kami.</p>
+        </div>
+        <div class="grid-3 reveal">
+          <button type="button" class="gallery-item" data-title="Suasana Kelas Offline JIC Serang" data-desc="Slot dokumentasi kelas bahasa Jepang di Panancangan, Kec. Cipocok Jaya.">
+            <span class="jp">教室風景</span>
+            <strong>Slot Foto 1: Kelas Offline</strong>
+            <span>Klik untuk info penggantian</span>
+          </button>
+          <button type="button" class="gallery-item" data-title="Latihan Percakapan &amp; Wawancara" data-desc="Slot dokumentasi sesi kaiwa dan simulasi mensetsu bersama pengajar.">
+            <span class="jp">会話・面接</span>
+            <strong>Slot Foto 2: Latihan Mensetsu</strong>
+            <span>Klik untuk info penggantian</span>
+          </button>
+          <button type="button" class="gallery-item" data-title="Try Out JLPT / JFT-Basic" data-desc="Slot dokumentasi simulasi ujian bahasa Jepang peserta JIC Serang.">
+            <span class="jp">模擬試験</span>
+            <strong>Slot Foto 3: Try Out Ujian</strong>
+            <span>Klik untuk info penggantian</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang, Visi Misi & Legalitas -->
+    <section class="section" id="tentang">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Profil Lembaga</span>
+          <h2>Legalitas &amp; Profil Singkat</h2>
+          <p>Cabang resmi JIC Indonesia (sejak 2013) untuk wilayah Serang &amp; Banten.</p>
+        </div>
+
+        <div class="vm-grid reveal">
+          <div class="vm-card">
+            <h3>Visi</h3>
+            <p>Menjadi lembaga bahasa Jepang, konsultan karir, dan pendidikan yang modern, dinamis, dan suportif dalam mendukung masyarakat Indonesia mencapai kesuksesan di Jepang.</p>
+          </div>
+          <div class="card">
+            <h3>Misi</h3>
+            <ul class="check-list" style="margin-top:8px;">
+              <li><span class="check-badge">1</span>Menyelenggarakan pendidikan bahasa Jepang yang bermutu, efisien, dan efektif.</li>
+              <li><span class="check-badge">2</span>Memperkuat kemampuan komunikasi bahasa Jepang untuk lingkungan kerja nyata.</li>
+              <li><span class="check-badge">3</span>Menanamkan pemahaman budaya &amp; etika kerja Jepang agar peserta cepat beradaptasi.</li>
+              <li><span class="check-badge">4</span>Membekali keterampilan teknis maupun non-teknis yang relevan.</li>
+              <li><span class="check-badge">5</span>Mendampingi proses rekrutmen dan penempatan tenaga kerja ke Jepang secara resmi.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="legal-card reveal" id="legalitas">
+          <div>
+            <h3>Bagian Resmi dari JIC Indonesia (Sejak 2013)</h3>
+            <p style="font-size:0.92rem;color:var(--text-muted);">JIC Indonesia berpusat di Jl. Ki Ageng Pemanahan No. 21, Sorosutan, Kec. Umbulharjo, Kota Yogyakarta. Melalui izin Kementerian Ketenagakerjaan RI dan registrasi OTIT, cabang Serang mengacu pada standar kurikulum dan jalur resmi pusat.</p>
+          </div>
+          <div class="legal-badges">
+            <div class="legal-badge"><span>Izin Kemnaker RI (Pusat)</span><strong>2/1381/HK.03.01/VI/2024</strong></div>
+            <div class="legal-badge"><span>Registrasi OTIT Jepang (Pusat)</span><strong>IDN000485</strong></div>
+            <div class="legal-badge"><span>Website Resmi Pusat</span><a href="https://jicindonesia.com/" target="_blank" rel="noopener noreferrer" style="color:var(--crimson);font-weight:700;">jicindonesia.com →</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form & Kontak -->
+    <section class="section section-alt" id="kontak">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Hubungi Kami</span>
+          <h2>Daftar atau Konsultasi Gratis</h2>
+          <p>Isi data singkat di bawah ini untuk langsung terhubung ke WhatsApp admin JIC Serang.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="form-card reveal">
+            <h3>Form Konsultasi Cepat</h3>
+            <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:18px;">Otomatis mengirim pesan terstruktur ke WhatsApp admin JIC Serang.</p>
+            <form id="regForm">
+              <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" placeholder="Contoh: Budi Santoso" required />
+              </div>
+              <div class="form-group">
+                <label for="domisili">Domisili (Kota / Kecamatan)</label>
+                <input type="text" id="domisili" placeholder="Contoh: Cipocok Jaya, Serang" required />
+              </div>
+              <div class="form-group">
+                <label for="kondisi">Kemampuan Bahasa Jepang Saat Ini</label>
+                <select id="kondisi">
+                  <option value="Pemula total (belum bisa sama sekali)">Pemula total (belum bisa sama sekali)</option>
+                  <option value="Sedang belajar dasar (N5)">Sedang belajar dasar (N5)</option>
+                  <option value="Sudah punya N4 / JFT-Basic A2">Sudah punya N4 / JFT-Basic A2</option>
+                  <option value="Eks-Magang Jepang">Eks-Magang Jepang</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="program">Jalur yang Diminati</label>
+                <select id="program">
+                  <option value="Kerja Resmi di Jepang (SSW / Tokuteiginou)">Kerja Resmi di Jepang (SSW / Tokuteiginou)</option>
+                  <option value="Pelatihan Kerja / Magang (Info Ikusei Shuro 2027)">Pelatihan Kerja / Magang (Info Ikusei Shuro 2027)</option>
+                  <option value="Belajar Bahasa Jepang dari Nol">Belajar Bahasa Jepang dari Nol</option>
+                  <option value="Masih bingung — ingin konsultasi dulu">Masih bingung — ingin konsultasi dulu</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="catatan">Pertanyaan Singkat (Opsional)</label>
+                <textarea id="catatan" rows="3" placeholder="Misal: jadwal kelas baru, biaya, atau syarat umur..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-wa btn-lg" style="width:100%;">Kirim ke WhatsApp JIC Serang</button>
+            </form>
+          </div>
+
+          <div class="info-card reveal">
+            <h3>Kantor Cabang JIC Serang</h3>
+            <div class="info-list">
+              <div class="info-row">
+                <div class="info-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
+                <div><strong>Alamat</strong><span>Panancangan, Kec. Cipocok Jaya, Kota Serang, Banten 42118</span></div>
+              </div>
+              <div class="info-row">
+                <div class="info-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
+                <div><strong>Telepon / WhatsApp</strong><a href="https://wa.me/6285977228782" target="_blank" rel="noopener noreferrer">0859-7722-8782</a></div>
+              </div>
+              <div class="info-row">
+                <div class="info-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
+                <div><strong>Jam Buka</strong><span>Senin – Jumat, 08.00 – 17.00 WIB<br /><small style="color:#cbd5e1;font-weight:500;">Sabtu – Minggu Tutup</small></span></div>
+              </div>
+            </div>
+            <a href="https://goo.gl/maps/ddDLxTnKjMUruiBi9?g_st=ac" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">Buka di Google Maps →</a>
+            <div class="social-row">
+              <a href="https://www.instagram.com/jic_serang" target="_blank" rel="noopener noreferrer" class="social-chip">Instagram @jic_serang</a>
+              <a href="https://www.tiktok.com/@jic.serang" target="_blank" rel="noopener noreferrer" class="social-chip">TikTok @jic.serang</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/img/logo-jic-serang-white.png" alt="Japan Interstudy Center Serang" class="brand-logo brand-logo-dark" />
+          </div>
+          <p>Cabang resmi Japan Interstudy Center (JIC) Indonesia di Kota Serang, Banten. Fokus membimbing pelatihan bahasa Jepang, program Magang / Ikusei Shuro 2027, dan Kerja Resmi (SSW / Tokuteiginou).</p>
+        </div>
+        <div>
+          <h4>Program Utama</h4>
+          <ul class="footer-links">
+            <li><a href="kerja.html">Kerja Resmi (SSW / TG)</a></li>
+            <li><a href="magang.html">Pelatihan Kerja / Magang</a></li>
+            <li><a href="magang.html#ikusei">Update Ikusei Shuro 2027</a></li>
+            <li><a href="kelas.html">Kelas Bahasa dari Nol</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Informasi &amp; Syarat</h4>
+          <ul class="footer-links">
+            <li><a href="syarat.html">Ujian &amp; Berkas Berangkat</a></li>
+            <li><a href="panduan.html">Panduan Hidup di Jepang</a></li>
+            <li><a href="panduan.html#kamus">Kamus Istilah Awam</a></li>
+            <li><a href="panduan.html#faq">Tanya Jawab (Q&amp;A)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak JIC Serang</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/6285977228782" target="_blank" rel="noopener noreferrer">WA: 0859-7722-8782</a></li>
+            <li><a href="https://goo.gl/maps/ddDLxTnKjMUruiBi9?g_st=ac" target="_blank" rel="noopener noreferrer">Google Maps JIC Serang</a></li>
+            <li><a href="https://www.instagram.com/jic_serang" target="_blank" rel="noopener noreferrer">Instagram: @jic_serang</a></li>
+            <li><a href="https://www.tiktok.com/@jic.serang" target="_blank" rel="noopener noreferrer">TikTok: @jic.serang</a></li>
+            <li><a href="https://jicindonesia.com/" target="_blank" rel="noopener noreferrer">Pusat: jicindonesia.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 JIC Serang — Cabang Resmi JIC Indonesia.</span>
+        <span>Panancangan, Kec. Cipocok Jaya, Kota Serang, Banten 42118 • Senin–Jumat 08.00–17.00 WIB</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/6285977228782?text=Halo%20Admin%20JIC%20Serang%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20program%20ke%20Jepang." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Konsultasi Gratis via WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+    <span>Konsultasi Gratis</span>
+  </a>
+
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-label="Preview Informasi">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+
+  <nav class="bottom-nav" aria-label="Navigasi cepat mobile">
+    <a href="index.html" class="bn-item active">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+      <span>Beranda</span>
+    </a>
+    <a href="kerja.html" class="bn-item">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+      <span>Program</span>
+    </a>
+    <a href="syarat.html" class="bn-item">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="12" r="9"></circle><path d="M9 12l2 2 4-4"></path></svg>
+      <span>Syarat</span>
+    </a>
+    <a href="panduan.html" class="bn-item">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+      <span>Panduan</span>
+    </a>
+    <a href="https://wa.me/6285977228782?text=Halo%20Admin%20JIC%20Serang%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20program%20ke%20Jepang." target="_blank" rel="noopener noreferrer" class="bn-wa">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+      Tanya WA
+    </a>
+  </nav>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/updates.js"></script>
+</body>
+</html>
