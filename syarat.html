@@ -3375,9 +3375,190 @@ h1, h2, h3, h4,
   color: #0f2342;
 }
 
+
+/* === ACCESSIBILITY & DYNAMIC SYSTEM UPGRADES (DEC 2026) === */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 14px;
+  z-index: 99999;
+  background: #0f2342;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(15, 35, 66, 0.25);
+  transition: top 0.15s ease;
+}
+.skip-link:focus {
+  top: 14px;
+}
+:focus-visible {
+  outline: 3px solid #b91c1c;
+  outline-offset: 2px;
+}
+.drawer :focus-visible,
+.site-footer :focus-visible {
+  outline-color: #fda4af;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.update-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.update-search-wrap {
+  position: relative;
+  flex: 1 1 240px;
+  max-width: 380px;
+}
+.update-search {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px 10px 38px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  color: #0f2342;
+  background: #fff;
+}
+.update-search::placeholder {
+  color: #64748b;
+}
+.update-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748b;
+  pointer-events: none;
+}
+.update-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  font-size: 0.82rem;
+  color: #475569;
+  margin-bottom: 14px;
+}
+.sync-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334155;
+  font-weight: 500;
+  font-size: 0.78rem;
+}
+.sync-pill.is-live {
+  background: #ecfdf5;
+  color: #065f46;
+}
+.sync-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #94a3b8;
+}
+.sync-pill.is-live .sync-dot {
+  background: #10b981;
+}
+
+.card-media {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  background: #f1f5f9;
+  display: block;
+}
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  align-items: center;
+  margin-top: auto;
+}
+.btn-text-link {
+  background: none;
+  border: none;
+  padding: 6px 0;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475569;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+}
+.btn-text-link:hover {
+  color: #0f2342;
+  text-decoration: underline;
+}
+.modal-article-img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 12px 0 14px;
+  background: #f1f5f9;
+}
+.modal-article-body p {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: #334155;
+  margin: 0 0 10px;
+}
+
+.skeleton-card {
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  padding: 18px;
+}
+.skel-line {
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+  background-size: 200% 100%;
+  animation: jicSkel 1.2s infinite linear;
+  margin-bottom: 10px;
+}
+.skel-line.short { width: 42%; }
+.skel-line.title { height: 18px; width: 78%; }
+.skel-line.mid { width: 64%; }
+@keyframes jicSkel {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.filter-btn {
+  min-height: 40px;
+}
+
 </style>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
   <header class="site-header" id="siteHeader">
     <div class="container nav-wrap">
       <a href="index.html" class="brand" aria-label="Beranda JIC Serang">
@@ -3512,7 +3693,7 @@ h1, h2, h3, h4,
     </div>
   </aside>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="page-hero">
       <div class="container">
         <div class="breadcrumb"><a href="index.html">Beranda</a> / <span>Ujian &amp; Syarat</span></div>
@@ -3902,6 +4083,16 @@ document.addEventListener("click", (e) => {
 
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeAllDropdowns();
+});
+
+
+
+// Global Escape Key Handler (Drawer, Dropdowns & Modal)
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "Escape") return;
+  if (typeof closeModal === "function") closeModal();
+  if (typeof closeDrawer === "function") closeDrawer();
+  if (typeof closeAllDropdowns === "function") closeAllDropdowns();
 });
 
 </script>

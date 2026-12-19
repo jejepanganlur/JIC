@@ -3375,9 +3375,190 @@ h1, h2, h3, h4,
   color: #0f2342;
 }
 
+
+/* === ACCESSIBILITY & DYNAMIC SYSTEM UPGRADES (DEC 2026) === */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 14px;
+  z-index: 99999;
+  background: #0f2342;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(15, 35, 66, 0.25);
+  transition: top 0.15s ease;
+}
+.skip-link:focus {
+  top: 14px;
+}
+:focus-visible {
+  outline: 3px solid #b91c1c;
+  outline-offset: 2px;
+}
+.drawer :focus-visible,
+.site-footer :focus-visible {
+  outline-color: #fda4af;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.update-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.update-search-wrap {
+  position: relative;
+  flex: 1 1 240px;
+  max-width: 380px;
+}
+.update-search {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px 10px 38px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  color: #0f2342;
+  background: #fff;
+}
+.update-search::placeholder {
+  color: #64748b;
+}
+.update-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748b;
+  pointer-events: none;
+}
+.update-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  font-size: 0.82rem;
+  color: #475569;
+  margin-bottom: 14px;
+}
+.sync-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334155;
+  font-weight: 500;
+  font-size: 0.78rem;
+}
+.sync-pill.is-live {
+  background: #ecfdf5;
+  color: #065f46;
+}
+.sync-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #94a3b8;
+}
+.sync-pill.is-live .sync-dot {
+  background: #10b981;
+}
+
+.card-media {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  background: #f1f5f9;
+  display: block;
+}
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  align-items: center;
+  margin-top: auto;
+}
+.btn-text-link {
+  background: none;
+  border: none;
+  padding: 6px 0;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475569;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+}
+.btn-text-link:hover {
+  color: #0f2342;
+  text-decoration: underline;
+}
+.modal-article-img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 12px 0 14px;
+  background: #f1f5f9;
+}
+.modal-article-body p {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: #334155;
+  margin: 0 0 10px;
+}
+
+.skeleton-card {
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  padding: 18px;
+}
+.skel-line {
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+  background-size: 200% 100%;
+  animation: jicSkel 1.2s infinite linear;
+  margin-bottom: 10px;
+}
+.skel-line.short { width: 42%; }
+.skel-line.title { height: 18px; width: 78%; }
+.skel-line.mid { width: 64%; }
+@keyframes jicSkel {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.filter-btn {
+  min-height: 40px;
+}
+
 </style>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
   <header class="site-header" id="siteHeader">
     <div class="container nav-wrap">
       <a href="index.html" class="brand" aria-label="Beranda JIC Serang">
@@ -3510,7 +3691,7 @@ h1, h2, h3, h4,
     </div>
   </aside>
 
-    <main>
+    <main id="main-content" tabindex="-1">
     <section class="hero-f10">
       <div class="hero-fuji-band" aria-hidden="true"></div>
       <div class="container hero-card-wrap">
@@ -4213,15 +4394,12 @@ document.addEventListener("keydown", (e) => {
 </script>
   <script>
 window.JIC_INLINE_UPDATES = {"updatedAt": "2026-12-19", "jobs": [{"id": "ikusei-daikyou-plesteran", "title": "Job Plesteran — Daikyou Kensetsu", "program": "Ikusei Shuro / Magang", "sector": "Konstruksi (Plesteran)", "location": "Prefektur Chiba & Ibaraki", "quota": "12 orang", "salary": "¥207.500/bln (kotor)", "salaryNet": "¥126.217/bln (bersih) • ¥1.245/jam", "housing": "Asrama ¥22.000/bln • Jam 07.00–16.30 (istirahat 150 mnt, makan pribadi)", "status": "Buka", "deadline": "Mendan: Senin, 21 Des 2026", "interview": "Selasa, 26 Jan 2027 — Hotel WTC (Interview Langsung)", "departure": "September 2027", "requirements": "Laki-laki • Usia 19–28 thn • Min. SMA/SMK/MA • Bahasa min. N4/JFT A2 atau N5/JFT A1 • BMI 18,5–25 • Fisik kuat, aktif & energik", "testInfo": "Tes Fisik & IQ (Kreplin & Push Up)", "note": "Full cover untuk mensetsu PP Bali dari JIC.", "waText": "Halo Admin JIC Serang, saya ingin mendaftar / bertanya tentang lowongan Ikusei Shuro Job Plesteran — Daikyou Kensetsu (Chiba & Ibaraki)."}, {"id": "job-template-ssw-1", "title": "Contoh: Staf Perhotelan / Housekeeping", "program": "SSW", "sector": "Perhotelan", "location": "Jepang (isi kota/prefektur)", "salary": "Isi estimasi gaji (¥/bln)", "status": "Tutup", "deadline": "Slot contoh — edit lewat Google Sheets / update.json", "note": "Syarat: JFT-Basic A2 / JLPT N4 + sertifikat skill Perhotelan.", "waText": "Halo Admin JIC Serang, saya ingin menanyakan info lowongan SSW Perhotelan terbaru."}, {"id": "job-template-ssw-2", "title": "Contoh: Perawat Lansia (Caregiver)", "program": "SSW", "sector": "Caregiver", "location": "Jepang (isi kota/prefektur)", "salary": "Isi estimasi gaji (¥/bln)", "status": "Tutup", "deadline": "Slot contoh — edit lewat Google Sheets / update.json", "note": "Syarat: JFT-Basic A2 / JLPT N4 + sertifikat Kaigo / Caregiver.", "waText": "Halo Admin JIC Serang, saya ingin menanyakan info lowongan SSW Caregiver terbaru."}], "news": [{"id": "news-daikyou-mendan", "category": "Pengumuman", "date": "2026-12-19", "title": "Mendan Job Plesteran (Daikyou Kensetsu) — 21 Des 2026", "summary": "Lowongan Ikusei Shuro masih dibuka (kuota 12 orang, Chiba & Ibaraki). Full cover mensetsu PP Bali dari JIC.", "link": "info.html#lowongan"}, {"id": "news-ikusei-2027", "category": "Pengumuman", "date": "2026-12-18", "title": "Persiapan Aturan Baru Ikusei Shuro (1 April 2027)", "summary": "Ringkasan perubahan sistem magang Jepang menuju durasi 3 tahun dan jalur langsung ke SSW 1.", "link": "magang.html#ikusei"}, {"id": "news-konsultasi", "category": "Info", "date": "2026-12-01", "title": "Konsultasi Gratis Setiap Senin–Jumat", "summary": "Datang ke kantor JIC Serang (08.00–17.00 WIB) atau hubungi admin melalui WhatsApp resmi 0859-7722-8782.", "link": "index.html#kontak"}]};
-/* === JIC SERANG DYNAMIC UPDATES (GOOGLE SHEETS + JSON + INLINE FALLBACK) ===
- * Opsi 1 (Rekomendasi): Impor "template-google-sheets-jic-serang.csv" ke Google Sheets,
- * lalu File -> Bagikan -> Publikasikan ke web -> pilih format CSV,
- * kemudian tempel link-nya di sheetCsvUrl di bawah.
- */
+/* === JIC SERANG DYNAMIC UPDATES (GOOGLE SHEETS + CACHE + JSON + INLINE FALLBACK) === */
 const JIC_UPDATES_CONFIG = {
   sheetCsvUrl: "https://docs.google.com/spreadsheets/d/1OHs96EnlvM-yL_dJvybHHtL9DrxWyQXTXZOduSJGXjY/gviz/tq?tqx=out:csv", // Terhubung ke Google Sheets JIC Serang
   jsonUrl: "data/update.json",
-  waNumber: "6285977228782"
+  waNumber: "6285977228782",
+  cacheKey: "jic_serang_updates_v2"
 };
 
 function escHtml(s) {
@@ -4233,35 +4411,75 @@ function escHtml(s) {
 function formatIndoDate(iso) {
   if (!iso) return "";
   const months = ["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
-  const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  const m = String(iso).trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
   if (!m) return escHtml(iso);
   return `${parseInt(m[3], 10)} ${months[parseInt(m[2], 10) - 1] || ""} ${m[1]}`;
 }
 
-function parseCsvLine(line) {
-  const out = [];
-  let cur = "", inQ = false;
-  for (let i = 0; i < line.length; i++) {
-    const ch = line[i];
-    if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
-    else if (ch === '"') { inQ = !inQ; }
-    else if (ch === "," && !inQ) { out.push(cur.trim()); cur = ""; }
-    else { cur += ch; }
+function formatTimeHm(ts) {
+  try {
+    const d = new Date(ts);
+    return d.toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" }) + " WIB";
+  } catch (e) {
+    return "";
   }
-  out.push(cur.trim());
-  return out;
+}
+
+function normalizeImageUrl(raw) {
+  const s = String(raw || "").trim();
+  if (!s) return "";
+  const d1 = s.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
+  if (d1) return `https://drive.google.com/thumbnail?id=${d1[1]}&sz=w1200`;
+  const d2 = s.match(/drive\.google\.com\/open\?id=([a-zA-Z0-9_-]+)/);
+  if (d2) return `https://drive.google.com/thumbnail?id=${d2[1]}&sz=w1200`;
+  const d3 = s.match(/drive\.google\.com\/uc\?.*?id=([a-zA-Z0-9_-]+)/);
+  if (d3) return `https://drive.google.com/thumbnail?id=${d3[1]}&sz=w1200`;
+  if (/^https?:\/\//i.test(s)) return s;
+  return "";
+}
+
+function isRowVisible(val) {
+  const v = String(val || "").trim().toLowerCase();
+  if (!v) return true;
+  return !["tidak", "no", "false", "0", "draft", "arsip", "sembunyi", "hide", "off"].includes(v);
+}
+
+function parseCsvRows(text) {
+  const rows = [];
+  let row = [];
+  let cur = "";
+  let inQ = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    const next = text[i + 1];
+    if (inQ) {
+      if (ch === '"' && next === '"') { cur += '"'; i++; }
+      else if (ch === '"') { inQ = false; }
+      else { cur += ch; }
+    } else {
+      if (ch === '"') { inQ = true; }
+      else if (ch === ",") { row.push(cur.trim()); cur = ""; }
+      else if (ch === "\r" && next === "\n") { row.push(cur.trim()); rows.push(row); row = []; cur = ""; i++; }
+      else if (ch === "\n" || ch === "\r") { row.push(cur.trim()); rows.push(row); row = []; cur = ""; }
+      else { cur += ch; }
+    }
+  }
+  if (cur.length || row.length) { row.push(cur.trim()); rows.push(row); }
+  return rows.filter((r) => r.some((cell) => cell !== ""));
 }
 
 function parseSheetCsv(text) {
-  const lines = text.split(/\r?\n/).filter((l) => l.trim());
-  if (lines.length < 2) return { jobs: [], news: [] };
-  const headers = parseCsvLine(lines[0]).map((h) => h.toLowerCase().trim());
+  const rows = parseCsvRows(text);
+  if (rows.length < 2) return { jobs: [], news: [] };
+  const headers = rows[0].map((h) => h.toLowerCase().trim());
   const jobs = [], news = [];
-  for (let i = 1; i < lines.length; i++) {
-    const cols = parseCsvLine(lines[i]);
+  for (let i = 1; i < rows.length; i++) {
+    const cols = rows[i];
     const row = {};
     headers.forEach((h, idx) => { row[h] = cols[idx] || ""; });
+    if (!isRowVisible(row.tampil || row.publish)) continue;
     const tipe = (row.tipe || row.type || "").toLowerCase();
+    const imgUrl = normalizeImageUrl(row.gambar || row.foto || row.image || row.poster);
     if (tipe === "job" || tipe === "lowongan") {
       jobs.push({
         id: row.id || `sheet-job-${i}`,
@@ -4280,6 +4498,8 @@ function parseSheetCsv(text) {
         requirements: row.syarat || "",
         testInfo: row.tes || "",
         note: row.catatan || row.note || "",
+        image: imgUrl,
+        fullText: row.isi_lengkap || row.detail || "",
         waText: row.wa || `Halo Admin JIC Serang, saya ingin menanyakan info lowongan: ${row.judul || ""}.`
       });
     } else if (tipe === "berita" || tipe === "kegiatan" || tipe === "news") {
@@ -4289,20 +4509,42 @@ function parseSheetCsv(text) {
         date: row.tanggal || row.date || "",
         title: row.judul || row.title || "Info Terbaru",
         summary: row.ringkasan || row.summary || "",
+        fullText: row.isi_lengkap || row.detail || "",
+        image: imgUrl,
         link: row.link || "info.html"
       });
     }
   }
+  news.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
   return { jobs, news };
 }
 
-async function loadJicUpdates() {
+function readCache() {
+  try {
+    const raw = localStorage.getItem(JIC_UPDATES_CONFIG.cacheKey);
+    if (!raw) return null;
+    const obj = JSON.parse(raw);
+    if (obj && obj.data && (Array.isArray(obj.data.jobs) || Array.isArray(obj.data.news))) return obj;
+  } catch (e) {}
+  return null;
+}
+
+function writeCache(data) {
+  try {
+    localStorage.setItem(JIC_UPDATES_CONFIG.cacheKey, JSON.stringify({ ts: Date.now(), data }));
+  } catch (e) {}
+}
+
+async function fetchLiveUpdates() {
   if (JIC_UPDATES_CONFIG.sheetCsvUrl) {
     try {
       const r = await fetch(JIC_UPDATES_CONFIG.sheetCsvUrl, { cache: "no-store" });
       if (r.ok) {
         const parsed = parseSheetCsv(await r.text());
-        if (parsed.jobs.length || parsed.news.length) return parsed;
+        if (parsed.jobs.length || parsed.news.length) {
+          writeCache(parsed);
+          return { data: parsed, source: "live", ts: Date.now() };
+        }
       }
     } catch (e) { /* fallback below */ }
   }
@@ -4310,14 +4552,67 @@ async function loadJicUpdates() {
     const r = await fetch(JIC_UPDATES_CONFIG.jsonUrl, { cache: "no-store" });
     if (r.ok) {
       const json = await r.json();
-      if (json && (Array.isArray(json.jobs) || Array.isArray(json.news))) return json;
+      if (json && (Array.isArray(json.jobs) || Array.isArray(json.news))) {
+        return { data: json, source: "json", ts: Date.now() };
+      }
     }
   } catch (e) { /* fallback below */ }
   if (typeof window !== "undefined" && window.JIC_INLINE_UPDATES) {
-    return window.JIC_INLINE_UPDATES;
+    return { data: window.JIC_INLINE_UPDATES, source: "fallback", ts: null };
   }
-  return { jobs: [], news: [] };
+  return { data: { jobs: [], news: [] }, source: "empty", ts: null };
 }
+
+function openArticleModal(item, type) {
+  const modalBackdrop = document.getElementById("infoModal");
+  const modalBody = document.getElementById("modalBody");
+  if (!modalBackdrop || !modalBody) return;
+  const imgHtml = item.image
+    ? `<img src="${escHtml(item.image)}" alt="${escHtml(item.title)}" class="modal-article-img" loading="lazy" onerror="this.remove()" />`
+    : "";
+  const bodySource = item.fullText || item.summary || item.note || "";
+  const paragraphs = String(bodySource)
+    .split(/\n+/)
+    .map((p) => p.trim())
+    .filter(Boolean)
+    .map((p) => `<p>${escHtml(p)}</p>`)
+    .join("");
+  const shareText = encodeURIComponent(`${item.title} — Info terbaru JIC Serang: ${window.location.href.split("#")[0]}`);
+  const actionBtn = type === "job"
+    ? `<a href="https://wa.me/${JIC_UPDATES_CONFIG.waNumber}?text=${encodeURIComponent(item.waText || item.title)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size:0.88rem;padding:10px 16px;">Daftar / Tanya WA</a>`
+    : (item.link ? `<a href="${escHtml(item.link)}"${/^https?:\/\//i.test(item.link) ? ' target="_blank" rel="noopener noreferrer"' : ""} class="btn btn-primary" style="font-size:0.88rem;padding:10px 16px;">Buka Tautan</a>` : "");
+
+  modalBody.innerHTML = `
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px;padding-right:36px;">
+      <span class="bento-chip ${type === "job" ? "crimson" : "navy"}">${escHtml(type === "job" ? (item.program || "Lowongan") : (item.category || "Info"))}</span>
+      ${item.date ? `<time style="font-size:0.82rem;color:#64748b;">${formatIndoDate(item.date)}</time>` : ""}
+    </div>
+    <h3 style="color:#0f2342;margin:0 0 8px;padding-right:28px;">${escHtml(item.title)}</h3>
+    ${imgHtml}
+    <div class="modal-article-body">${paragraphs || "<p>Hubungi admin JIC Serang untuk informasi selengkapnya.</p>"}</div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px;">
+      ${actionBtn}
+      <a href="https://wa.me/?text=${shareText}" target="_blank" rel="noopener noreferrer" class="btn-text-link">Bagikan ke WA ↗</a>
+    </div>
+  `;
+  modalBackdrop.classList.add("open");
+  document.body.style.overflow = "hidden";
+  const closeBtn = document.getElementById("modalClose");
+  if (closeBtn) closeBtn.focus();
+}
+
+function renderSkeletons(count) {
+  return Array.from({ length: count }).map(() => `
+    <div class="skeleton-card" aria-hidden="true">
+      <div class="skel-line short"></div>
+      <div class="skel-line title"></div>
+      <div class="skel-line"></div>
+      <div class="skel-line mid"></div>
+    </div>
+  `).join("");
+}
+
+const _jicNewsMap = new Map();
 
 function renderJobCard(j) {
   const isOpen = String(j.status || "").toLowerCase() === "buka";
@@ -4325,6 +4620,10 @@ function renderJobCard(j) {
   const progCls = isMagang ? "amber" : "crimson";
   const statusCls = isOpen ? "open" : "closed";
   const waMsg = encodeURIComponent(j.waText || `Halo Admin JIC Serang, saya ingin info lowongan: ${j.title}`);
+  const shareMsg = encodeURIComponent(`Lowongan Jepang (${j.program || "JIC Serang"}): ${j.title} — ${j.location || ""}. Info: ${window.location.href.split("#")[0]}`);
+  const imgHtml = j.image
+    ? `<img src="${escHtml(j.image)}" alt="Poster ${escHtml(j.title)}" class="card-media" loading="lazy" onerror="this.remove()" />`
+    : "";
 
   const hasDetails = Boolean(j.salaryNet || j.housing || j.interview || j.departure || j.requirements || j.testInfo);
   const detailsHtml = hasDetails ? `
@@ -4343,6 +4642,7 @@ function renderJobCard(j) {
 
   return `
     <article class="job-card ${isOpen ? "is-open" : ""}">
+      ${imgHtml}
       <div class="job-top">
         <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
           <span class="bento-chip ${progCls}">${escHtml(j.program || "SSW")}</span>
@@ -4360,26 +4660,54 @@ function renderJobCard(j) {
       ${detailsHtml}
       <div class="job-foot">
         <small>${escHtml(j.deadline || "")}</small>
-        <a href="https://wa.me/${JIC_UPDATES_CONFIG.waNumber}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="mini-link">Daftar / Tanya WA →</a>
+        <div class="card-actions">
+          <a href="https://wa.me/?text=${shareMsg}" target="_blank" rel="noopener noreferrer" class="btn-text-link" aria-label="Bagikan lowongan ${escHtml(j.title)} ke WhatsApp">Bagikan</a>
+          <a href="https://wa.me/${JIC_UPDATES_CONFIG.waNumber}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="mini-link">Daftar / Tanya WA →</a>
+        </div>
       </div>
     </article>
   `;
 }
 
 function renderNewsCard(n) {
+  const id = String(n.id || n.title);
+  _jicNewsMap.set(id, n);
   const href = escHtml(n.link || "info.html");
   const isExt = /^https?:\/\//i.test(n.link || "");
+  const imgHtml = n.image
+    ? `<img src="${escHtml(n.image)}" alt="Foto ${escHtml(n.title)}" class="card-media" loading="lazy" onerror="this.remove()" />`
+    : "";
+  const shareMsg = encodeURIComponent(`${n.title} — Info JIC Serang: ${window.location.href.split("#")[0]}`);
+  const hasModal = Boolean(n.fullText || n.image);
+  const primaryAction = hasModal
+    ? `<button type="button" class="mini-link" style="background:none;border:none;padding:0;cursor:pointer;font-family:inherit;" data-open-news="${escHtml(id)}">Baca detail →</button>`
+    : `<a href="${href}"${isExt ? ' target="_blank" rel="noopener noreferrer"' : ""} class="mini-link">Selengkapnya →</a>`;
+
   return `
     <article class="news-card">
+      ${imgHtml}
       <div class="news-top">
         <span class="bento-chip navy">${escHtml(n.category || "Info")}</span>
         <time>${formatIndoDate(n.date)}</time>
       </div>
       <h3>${escHtml(n.title)}</h3>
       <p>${escHtml(n.summary)}</p>
-      <a href="${href}"${isExt ? ' target="_blank" rel="noopener noreferrer"' : ""} class="mini-link">Selengkapnya →</a>
+      <div class="card-actions">
+        ${primaryAction}
+        <a href="https://wa.me/?text=${shareMsg}" target="_blank" rel="noopener noreferrer" class="btn-text-link" aria-label="Bagikan berita ${escHtml(n.title)} ke WhatsApp">Bagikan</a>
+      </div>
     </article>
   `;
+}
+
+function bindNewsModalClicks(container) {
+  if (!container) return;
+  container.querySelectorAll("[data-open-news]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const item = _jicNewsMap.get(btn.dataset.openNews);
+      if (item) openArticleModal(item, "news");
+    });
+  });
 }
 
 (async function initUpdates() {
@@ -4387,59 +4715,126 @@ function renderNewsCard(n) {
   const homeNewsEl = document.getElementById("homeNews");
   const allJobsEl = document.getElementById("allJobs");
   const allNewsEl = document.getElementById("allNews");
+  const syncEl = document.getElementById("syncStatus");
+  const jobCountEl = document.getElementById("jobCount");
+  const newsCountEl = document.getElementById("newsCount");
+  const jobSearchEl = document.getElementById("jobSearch");
+  const newsSearchEl = document.getElementById("newsSearch");
   if (!homeJobsEl && !homeNewsEl && !allJobsEl && !allNewsEl) return;
 
-  const data = await loadJicUpdates();
-  const jobs = Array.isArray(data.jobs) ? data.jobs : [];
-  const news = Array.isArray(data.news) ? data.news : [];
+  let currentFilterJob = "all";
+  let currentFilterNews = "all";
+  let stateJobs = [];
+  let stateNews = [];
 
-  if (homeJobsEl) {
-    const openFirst = [...jobs].sort((a, b) => (String(a.status).toLowerCase() === "buka" ? -1 : 1) - (String(b.status).toLowerCase() === "buka" ? -1 : 1));
-    homeJobsEl.innerHTML = openFirst.slice(0, 2).map(renderJobCard).join("") ||
-      `<div class="empty-update">Belum ada lowongan aktif. Cek lagi nanti atau konsultasi via WhatsApp.</div>`;
-  }
-  if (homeNewsEl) {
-    homeNewsEl.innerHTML = news.slice(0, 2).map(renderNewsCard).join("") ||
-      `<div class="empty-update">Belum ada berita terbaru.</div>`;
-  }
+  function paintAll() {
+    const jobs = stateJobs;
+    const news = stateNews;
 
-  if (allJobsEl) {
-    const renderFilteredJobs = (filter) => {
+    if (homeJobsEl) {
+      const openFirst = [...jobs].sort((a, b) => (String(a.status).toLowerCase() === "buka" ? -1 : 1) - (String(b.status).toLowerCase() === "buka" ? -1 : 1));
+      homeJobsEl.innerHTML = openFirst.slice(0, 2).map(renderJobCard).join("") ||
+        `<div class="empty-update">Belum ada lowongan aktif. Cek lagi nanti atau konsultasi via WhatsApp.</div>`;
+    }
+    if (homeNewsEl) {
+      homeNewsEl.innerHTML = news.slice(0, 2).map(renderNewsCard).join("") ||
+        `<div class="empty-update">Belum ada berita terbaru.</div>`;
+      bindNewsModalClicks(homeNewsEl);
+    }
+
+    if (allJobsEl) {
+      const q = (jobSearchEl ? jobSearchEl.value : "").trim().toLowerCase();
       const filtered = jobs.filter((j) => {
-        if (filter === "all") return true;
-        if (filter === "tutup") return String(j.status).toLowerCase() !== "buka";
-        const p = String(j.program).toLowerCase();
-        if (filter === "magang") return p.includes("magang") || p.includes("ikusei");
-        return p.includes(filter);
+        const matchCat = currentFilterJob === "all"
+          ? true
+          : currentFilterJob === "tutup"
+            ? String(j.status).toLowerCase() !== "buka"
+            : currentFilterJob === "magang"
+              ? (String(j.program).toLowerCase().includes("magang") || String(j.program).toLowerCase().includes("ikusei"))
+              : String(j.program).toLowerCase().includes(currentFilterJob);
+        const hay = `${j.title} ${j.program} ${j.sector} ${j.location} ${j.note}`.toLowerCase();
+        return matchCat && (!q || hay.includes(q));
       });
       allJobsEl.innerHTML = filtered.map(renderJobCard).join("") ||
-        `<div class="empty-update">Tidak ada lowongan pada kategori ini.</div>`;
-    };
-    renderFilteredJobs("all");
-    document.querySelectorAll("[data-job-filter]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll("[data-job-filter]").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        renderFilteredJobs(btn.dataset.jobFilter);
+        `<div class="empty-update">Tidak ada lowongan yang cocok${q ? ` untuk "${escHtml(q)}"` : " pada kategori ini"}.</div>`;
+      if (jobCountEl) jobCountEl.textContent = `${filtered.length} dari ${jobs.length} lowongan ditampilkan`;
+    }
+
+    if (allNewsEl) {
+      const q = (newsSearchEl ? newsSearchEl.value : "").trim().toLowerCase();
+      const filtered = news.filter((n) => {
+        const matchCat = currentFilterNews === "all" || String(n.category).toLowerCase() === currentFilterNews;
+        const hay = `${n.title} ${n.category} ${n.summary} ${n.fullText}`.toLowerCase();
+        return matchCat && (!q || hay.includes(q));
       });
-    });
+      allNewsEl.innerHTML = filtered.map(renderNewsCard).join("") ||
+        `<div class="empty-update">Belum ada berita atau kegiatan yang cocok${q ? ` untuk "${escHtml(q)}"` : " pada kategori ini"}.</div>`;
+      bindNewsModalClicks(allNewsEl);
+      if (newsCountEl) newsCountEl.textContent = `${filtered.length} dari ${news.length} berita ditampilkan`;
+    }
   }
 
-  if (allNewsEl) {
-    const renderFilteredNews = (filter) => {
-      const filtered = news.filter((n) => filter === "all" || String(n.category).toLowerCase() === filter);
-      allNewsEl.innerHTML = filtered.map(renderNewsCard).join("") ||
-        `<div class="empty-update">Belum ada berita pada kategori ini.</div>`;
-    };
-    renderFilteredNews("all");
-    document.querySelectorAll("[data-news-filter]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll("[data-news-filter]").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        renderFilteredNews(btn.dataset.newsFilter);
-      });
-    });
+  function setSyncBadge(source, ts) {
+    if (!syncEl) return;
+    if (source === "live") {
+      syncEl.className = "sync-pill is-live";
+      syncEl.innerHTML = `<span class="sync-dot" aria-hidden="true"></span>Terhubung Google Sheets${ts ? ` • ${formatTimeHm(ts)}` : ""}`;
+    } else if (source === "cache") {
+      syncEl.className = "sync-pill";
+      syncEl.innerHTML = `<span class="sync-dot" aria-hidden="true"></span>Menampilkan cache terakhir, menyinkronkan...`;
+    } else {
+      syncEl.className = "sync-pill";
+      syncEl.innerHTML = `<span class="sync-dot" aria-hidden="true"></span>Menampilkan data cadangan lokal`;
+    }
   }
+
+  document.querySelectorAll("[data-job-filter]").forEach((btn) => {
+    btn.setAttribute("aria-pressed", btn.classList.contains("active") ? "true" : "false");
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-job-filter]").forEach((b) => {
+        b.classList.remove("active");
+        b.setAttribute("aria-pressed", "false");
+      });
+      btn.classList.add("active");
+      btn.setAttribute("aria-pressed", "true");
+      currentFilterJob = btn.dataset.jobFilter;
+      paintAll();
+    });
+  });
+
+  document.querySelectorAll("[data-news-filter]").forEach((btn) => {
+    btn.setAttribute("aria-pressed", btn.classList.contains("active") ? "true" : "false");
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-news-filter]").forEach((b) => {
+        b.classList.remove("active");
+        b.setAttribute("aria-pressed", "false");
+      });
+      btn.classList.add("active");
+      btn.setAttribute("aria-pressed", "true");
+      currentFilterNews = btn.dataset.newsFilter;
+      paintAll();
+    });
+  });
+
+  if (jobSearchEl) jobSearchEl.addEventListener("input", paintAll);
+  if (newsSearchEl) newsSearchEl.addEventListener("input", paintAll);
+
+  const cached = readCache();
+  if (cached) {
+    stateJobs = Array.isArray(cached.data.jobs) ? cached.data.jobs : [];
+    stateNews = Array.isArray(cached.data.news) ? cached.data.news : [];
+    setSyncBadge("cache", cached.ts);
+    paintAll();
+  } else {
+    if (allJobsEl) allJobsEl.innerHTML = renderSkeletons(2);
+    if (allNewsEl) allNewsEl.innerHTML = renderSkeletons(2);
+  }
+
+  const res = await fetchLiveUpdates();
+  stateJobs = Array.isArray(res.data.jobs) ? res.data.jobs : [];
+  stateNews = Array.isArray(res.data.news) ? res.data.news : [];
+  setSyncBadge(res.source, res.ts);
+  paintAll();
 })();
 
 </script>
