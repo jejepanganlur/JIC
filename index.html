@@ -2962,6 +2962,419 @@ h1, h2, h3, h4,
   }
 }
 
+/* === CHECK-LIST FLEX BUG FIX (GLOBAL) === */
+.check-list li {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+}
+
+.check-list .check-badge {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.check-list .check-body {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.54;
+}
+
+/* === PANDUAN INFOGRAFIS: GAJI, NENKIN, ETIKA, MUSIM, SAMPAH & DARURAT === */
+.salary-flow {
+  display: grid;
+  grid-template-columns: 1fr auto 1.35fr auto 1fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.sf-stage {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid var(--navy);
+  border-radius: 16px;
+  padding: 18px 16px;
+  box-shadow: 0 6px 18px rgba(15, 35, 66, 0.045);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sf-stage.gross { border-top-color: #163b72; }
+.sf-stage.deduct { border-top-color: var(--crimson); background: #fffafa; }
+.sf-stage.net { border-top-color: #16a34a; background: #f6fdf9; }
+
+.sf-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+}
+
+.sf-stage h3 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f1f38;
+  margin: 0;
+}
+
+.sf-stage p {
+  font-size: 0.84rem;
+  color: #475569;
+  line-height: 1.52;
+  margin: 0;
+}
+
+.sf-chips {
+  display: grid;
+  gap: 6px;
+}
+
+.sf-chips span {
+  display: block;
+  background: #ffffff;
+  border: 1px solid #f1d3d6;
+  border-radius: 10px;
+  padding: 7px 10px;
+  font-size: 0.8rem;
+  color: #334155;
+  line-height: 1.38;
+}
+
+.sf-chips strong {
+  color: var(--crimson);
+}
+
+.sf-arrow {
+  display: grid;
+  place-items: center;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.sf-note {
+  font-size: 0.79rem;
+  color: #64748b;
+  margin: 12px 0 0;
+  line-height: 1.5;
+}
+
+.nenkin-card {
+  background: linear-gradient(135deg, #f0f6ff 0%, #ffffff 100%);
+  border: 1px solid #dbe7f7;
+  border-radius: 18px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.nenkin-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.06rem;
+  color: #0f1f38;
+  margin: 0 0 8px;
+}
+
+.nenkin-card p {
+  font-size: 0.87rem;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.sub-block-title {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #0f1f38;
+  margin: 0 0 12px;
+}
+
+.etika-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.etika-card {
+  background: #ffffff;
+  border: 1px solid #e6edf5;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 4px 14px rgba(15, 35, 66, 0.04);
+}
+
+.etika-jp {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--crimson);
+  background: var(--crimson-soft);
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.etika-card h4 {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #0f1f38;
+  margin: 0 0 5px;
+}
+
+.etika-card p {
+  font-size: 0.8rem;
+  color: #475569;
+  line-height: 1.48;
+  margin: 0;
+}
+
+.season-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.season-card {
+  background: #ffffff;
+  border: 1px solid #e6edf5;
+  border-radius: 16px;
+  padding: 15px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.season-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-bottom: 4px;
+}
+
+.season-card.spring .season-dot { background: #ec4899; }
+.season-card.summer .season-dot { background: #f59e0b; }
+.season-card.autumn .season-dot { background: #ea580c; }
+.season-card.winter .season-dot { background: #0284c7; }
+
+.season-card strong {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  color: #0f1f38;
+}
+
+.season-card small {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.season-card p {
+  font-size: 0.79rem;
+  color: #475569;
+  line-height: 1.46;
+  margin: 0;
+}
+
+.trash-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.trash-pill {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 11px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.trash-pill strong {
+  font-size: 0.84rem;
+  color: #0f1f38;
+}
+
+.trash-pill span {
+  font-size: 0.76rem;
+  color: #64748b;
+  line-height: 1.38;
+}
+
+.emergency-card {
+  background: linear-gradient(145deg, #0f2342 0%, #1a3763 100%);
+  color: #ffffff;
+  border-radius: 18px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.em-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #fca5a5;
+}
+
+.emergency-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+.em-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.em-box {
+  border-radius: 14px;
+  padding: 14px 12px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.em-box.fire {
+  background: rgba(200, 29, 37, 0.24);
+  border-color: rgba(252, 165, 165, 0.35);
+}
+
+.em-num {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1.05;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.em-box strong {
+  font-size: 0.86rem;
+  color: #ffffff;
+}
+
+.em-box small {
+  font-size: 0.73rem;
+  color: #dbeafe;
+  line-height: 1.38;
+}
+
+.em-tip {
+  font-size: 0.79rem;
+  color: #cbd5e1;
+  line-height: 1.48;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .salary-flow {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .sf-arrow {
+    transform: rotate(90deg);
+    line-height: 1;
+    height: 20px;
+  }
+
+  .etika-grid,
+  .season-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .trash-grid,
+  .em-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* === JOB CARD RICH MINIMAL DETAILS (DAIKYOU / GOOGLE SHEETS) === */
+.job-card.is-open {
+  border-top: 4px solid #16a34a;
+}
+
+.job-quota {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.job-highlight {
+  background: #fef9c3;
+  color: #713f12 !important;
+  padding: 6px 10px;
+  border-radius: 9px;
+  font-weight: 500;
+}
+
+.job-details {
+  border: 1px solid #e6edf5;
+  border-radius: 10px;
+  background: #f8fafc;
+  padding: 8px 11px;
+  font-size: 0.78rem;
+}
+
+.job-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--navy);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.job-details summary::after {
+  content: "+";
+  color: var(--crimson);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.job-details[open] summary::after {
+  content: "−";
+}
+
+.job-detail-body {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #e2e8f0;
+  display: grid;
+  gap: 5px;
+  color: #475569;
+  line-height: 1.46;
+}
+
+.job-detail-body strong {
+  color: #0f2342;
+}
+
 </style>
 </head>
 <body>
@@ -3419,11 +3832,11 @@ h1, h2, h3, h4,
           <div class="card">
             <h3>Misi</h3>
             <ul class="check-list" style="margin-top:8px;">
-              <li><span class="check-badge">1</span>Menyelenggarakan pendidikan bahasa Jepang yang bermutu, efisien, dan efektif.</li>
-              <li><span class="check-badge">2</span>Memperkuat kemampuan komunikasi bahasa Jepang untuk lingkungan kerja nyata.</li>
-              <li><span class="check-badge">3</span>Menanamkan pemahaman budaya &amp; etika kerja Jepang agar peserta cepat beradaptasi.</li>
-              <li><span class="check-badge">4</span>Membekali keterampilan teknis maupun non-teknis yang relevan.</li>
-              <li><span class="check-badge">5</span>Mendampingi proses rekrutmen dan penempatan tenaga kerja ke Jepang secara resmi.</li>
+              <li><span class="check-badge">1</span><div class="check-body">Menyelenggarakan pendidikan bahasa Jepang yang bermutu, efisien, dan efektif.</div></li>
+              <li><span class="check-badge">2</span><div class="check-body">Memperkuat kemampuan komunikasi bahasa Jepang untuk lingkungan kerja nyata.</div></li>
+              <li><span class="check-badge">3</span><div class="check-body">Menanamkan pemahaman budaya &amp; etika kerja Jepang agar peserta cepat beradaptasi.</div></li>
+              <li><span class="check-badge">4</span><div class="check-body">Membekali keterampilan teknis maupun non-teknis yang relevan.</div></li>
+              <li><span class="check-badge">5</span><div class="check-body">Mendampingi proses rekrutmen dan penempatan tenaga kerja ke Jepang secara resmi.</div></li>
             </ul>
           </div>
         </div>
@@ -3799,80 +4212,15 @@ document.addEventListener("keydown", (e) => {
 
 </script>
   <script>
-window.JIC_INLINE_UPDATES = {
-  "updatedAt": "2026-12-18",
-  "jobs": [
-    {
-      "id": "job-template-ssw-1",
-      "title": "Contoh: Staf Perhotelan / Housekeeping",
-      "program": "SSW",
-      "sector": "Perhotelan",
-      "location": "Jepang (isi kota/prefektur)",
-      "salary": "Isi estimasi gaji (¥/bln)",
-      "status": "Buka",
-      "deadline": "Contoh slot — ganti saat ada lowongan resmi",
-      "note": "Syarat: JFT-Basic A2 / JLPT N4 + sertifikat skill Perhotelan.",
-      "waText": "Halo Admin JIC Serang, saya ingin menanyakan info lowongan SSW Perhotelan terbaru."
-    },
-    {
-      "id": "job-template-ssw-2",
-      "title": "Contoh: Perawat Lansia (Caregiver)",
-      "program": "SSW",
-      "sector": "Caregiver",
-      "location": "Jepang (isi kota/prefektur)",
-      "salary": "Isi estimasi gaji (¥/bln)",
-      "status": "Buka",
-      "deadline": "Contoh slot — ganti saat ada lowongan resmi",
-      "note": "Syarat: JFT-Basic A2 / JLPT N4 + sertifikat Kaigo / Caregiver.",
-      "waText": "Halo Admin JIC Serang, saya ingin menanyakan info lowongan SSW Caregiver terbaru."
-    },
-    {
-      "id": "job-template-magang-1",
-      "title": "Contoh: Pelatihan Konstruksi / Caregiver",
-      "program": "Magang",
-      "sector": "Konstruksi",
-      "location": "Jepang (kontrak 1–3 thn)",
-      "salary": "Isi estimasi uang saku (¥/bln)",
-      "status": "Tutup",
-      "deadline": "Ubah status ke Buka saat pendaftaran dimulai",
-      "note": "Update aturan baru Ikusei Shuro dijadwalkan berlaku 1 April 2027.",
-      "waText": "Halo Admin JIC Serang, saya ingin menanyakan jadwal lowongan Magang / Ikusei Shuro terbaru."
-    }
-  ],
-  "news": [
-    {
-      "id": "news-1",
-      "category": "Pengumuman",
-      "date": "2026-12-18",
-      "title": "Persiapan Aturan Baru Ikusei Shuro (1 April 2027)",
-      "summary": "Ringkasan perubahan sistem magang Jepang menuju durasi 3 tahun dan jalur langsung ke SSW 1.",
-      "link": "magang.html#ikusei"
-    },
-    {
-      "id": "news-2",
-      "category": "Kegiatan",
-      "date": "2026-12-10",
-      "title": "Slot Dokumentasi: Kelas Bahasa & Latihan Mensetsu",
-      "summary": "Ganti teks ini dengan jadwal kelas baru, try out JLPT/JFT, atau dokumentasi cabang Panancangan.",
-      "link": "kelas.html"
-    },
-    {
-      "id": "news-3",
-      "category": "Info",
-      "date": "2026-12-01",
-      "title": "Konsultasi Gratis Setiap Senin–Jumat",
-      "summary": "Datang ke kantor JIC Serang (08.00–17.00 WIB) atau hubungi admin melalui WhatsApp resmi.",
-      "link": "index.html#kontak"
-    }
-  ]
-};
-/* === JIC SERANG DYNAMIC UPDATES (LOWONGAN & BERITA) ===
- * Default: membaca file "data/update.json" (edit mudah langsung di GitHub).
- * Opsional Google Sheets: isi URL "Publish to web -> CSV" pada sheetCsvUrl di bawah.
+window.JIC_INLINE_UPDATES = {"updatedAt": "2026-12-19", "jobs": [{"id": "ikusei-daikyou-plesteran", "title": "Job Plesteran — Daikyou Kensetsu", "program": "Ikusei Shuro / Magang", "sector": "Konstruksi (Plesteran)", "location": "Prefektur Chiba & Ibaraki", "quota": "12 orang", "salary": "¥207.500/bln (kotor)", "salaryNet": "¥126.217/bln (bersih) • ¥1.245/jam", "housing": "Asrama ¥22.000/bln • Jam 07.00–16.30 (istirahat 150 mnt, makan pribadi)", "status": "Buka", "deadline": "Mendan: Senin, 21 Des 2026", "interview": "Selasa, 26 Jan 2027 — Hotel WTC (Interview Langsung)", "departure": "September 2027", "requirements": "Laki-laki • Usia 19–28 thn • Min. SMA/SMK/MA • Bahasa min. N4/JFT A2 atau N5/JFT A1 • BMI 18,5–25 • Fisik kuat, aktif & energik", "testInfo": "Tes Fisik & IQ (Kreplin & Push Up)", "note": "Full cover untuk mensetsu PP Bali dari JIC.", "waText": "Halo Admin JIC Serang, saya ingin mendaftar / bertanya tentang lowongan Ikusei Shuro Job Plesteran — Daikyou Kensetsu (Chiba & Ibaraki)."}, {"id": "job-template-ssw-1", "title": "Contoh: Staf Perhotelan / Housekeeping", "program": "SSW", "sector": "Perhotelan", "location": "Jepang (isi kota/prefektur)", "salary": "Isi estimasi gaji (¥/bln)", "status": "Tutup", "deadline": "Slot contoh — edit lewat Google Sheets / update.json", "note": "Syarat: JFT-Basic A2 / JLPT N4 + sertifikat skill Perhotelan.", "waText": "Halo Admin JIC Serang, saya ingin menanyakan info lowongan SSW Perhotelan terbaru."}, {"id": "job-template-ssw-2", "title": "Contoh: Perawat Lansia (Caregiver)", "program": "SSW", "sector": "Caregiver", "location": "Jepang (isi kota/prefektur)", "salary": "Isi estimasi gaji (¥/bln)", "status": "Tutup", "deadline": "Slot contoh — edit lewat Google Sheets / update.json", "note": "Syarat: JFT-Basic A2 / JLPT N4 + sertifikat Kaigo / Caregiver.", "waText": "Halo Admin JIC Serang, saya ingin menanyakan info lowongan SSW Caregiver terbaru."}], "news": [{"id": "news-daikyou-mendan", "category": "Pengumuman", "date": "2026-12-19", "title": "Mendan Job Plesteran (Daikyou Kensetsu) — 21 Des 2026", "summary": "Lowongan Ikusei Shuro masih dibuka (kuota 12 orang, Chiba & Ibaraki). Full cover mensetsu PP Bali dari JIC.", "link": "info.html#lowongan"}, {"id": "news-ikusei-2027", "category": "Pengumuman", "date": "2026-12-18", "title": "Persiapan Aturan Baru Ikusei Shuro (1 April 2027)", "summary": "Ringkasan perubahan sistem magang Jepang menuju durasi 3 tahun dan jalur langsung ke SSW 1.", "link": "magang.html#ikusei"}, {"id": "news-konsultasi", "category": "Info", "date": "2026-12-01", "title": "Konsultasi Gratis Setiap Senin–Jumat", "summary": "Datang ke kantor JIC Serang (08.00–17.00 WIB) atau hubungi admin melalui WhatsApp resmi 0859-7722-8782.", "link": "index.html#kontak"}]};
+/* === JIC SERANG DYNAMIC UPDATES (GOOGLE SHEETS + JSON + INLINE FALLBACK) ===
+ * Opsi 1 (Rekomendasi): Impor "template-google-sheets-jic-serang.csv" ke Google Sheets,
+ * lalu File -> Bagikan -> Publikasikan ke web -> pilih format CSV,
+ * kemudian tempel link-nya di sheetCsvUrl di bawah.
  */
 const JIC_UPDATES_CONFIG = {
+  sheetCsvUrl: "https://docs.google.com/spreadsheets/d/1OHs96EnlvM-yL_dJvybHHtL9DrxWyQXTXZOduSJGXjY/gviz/tq?tqx=out:csv", // Terhubung ke Google Sheets JIC Serang
   jsonUrl: "data/update.json",
-  sheetCsvUrl: "",
   waNumber: "6285977228782"
 };
 
@@ -3921,9 +4269,16 @@ function parseSheetCsv(text) {
         program: row.program || "SSW",
         sector: row.bidang || row.sector || "",
         location: row.lokasi || row.location || "Jepang",
+        quota: row.kuota || "",
         salary: row.gaji || row.salary || "Hubungi admin",
+        salaryNet: row.gaji_bersih || "",
+        housing: row.asrama || "",
         status: row.status || "Buka",
         deadline: row.batas || row.deadline || "",
+        interview: row.interview || "",
+        departure: row.berangkat || "",
+        requirements: row.syarat || "",
+        testInfo: row.tes || "",
         note: row.catatan || row.note || "",
         waText: row.wa || `Halo Admin JIC Serang, saya ingin menanyakan info lowongan: ${row.judul || ""}.`
       });
@@ -3945,7 +4300,10 @@ async function loadJicUpdates() {
   if (JIC_UPDATES_CONFIG.sheetCsvUrl) {
     try {
       const r = await fetch(JIC_UPDATES_CONFIG.sheetCsvUrl, { cache: "no-store" });
-      if (r.ok) return parseSheetCsv(await r.text());
+      if (r.ok) {
+        const parsed = parseSheetCsv(await r.text());
+        if (parsed.jobs.length || parsed.news.length) return parsed;
+      }
     } catch (e) { /* fallback below */ }
   }
   try {
@@ -3963,25 +4321,46 @@ async function loadJicUpdates() {
 
 function renderJobCard(j) {
   const isOpen = String(j.status || "").toLowerCase() === "buka";
-  const progCls = String(j.program || "").toLowerCase().includes("magang") ? "amber" : "crimson";
+  const isMagang = String(j.program || "").toLowerCase().includes("magang") || String(j.program || "").toLowerCase().includes("ikusei");
+  const progCls = isMagang ? "amber" : "crimson";
   const statusCls = isOpen ? "open" : "closed";
   const waMsg = encodeURIComponent(j.waText || `Halo Admin JIC Serang, saya ingin info lowongan: ${j.title}`);
+
+  const hasDetails = Boolean(j.salaryNet || j.housing || j.interview || j.departure || j.requirements || j.testInfo);
+  const detailsHtml = hasDetails ? `
+    <details class="job-details">
+      <summary>Lihat syarat, jadwal &amp; rincian gaji</summary>
+      <div class="job-detail-body">
+        ${j.salaryNet ? `<div><strong>Gaji bersih / jam:</strong> ${escHtml(j.salaryNet)}</div>` : ""}
+        ${j.housing ? `<div><strong>Asrama &amp; kerja:</strong> ${escHtml(j.housing)}</div>` : ""}
+        ${j.interview ? `<div><strong>Interview:</strong> ${escHtml(j.interview)}</div>` : ""}
+        ${j.departure ? `<div><strong>Rencana berangkat:</strong> ${escHtml(j.departure)}</div>` : ""}
+        ${j.requirements ? `<div><strong>Persyaratan:</strong> ${escHtml(j.requirements)}</div>` : ""}
+        ${j.testInfo ? `<div><strong>Tes seleksi:</strong> ${escHtml(j.testInfo)}</div>` : ""}
+      </div>
+    </details>
+  ` : "";
+
   return `
-    <article class="job-card">
+    <article class="job-card ${isOpen ? "is-open" : ""}">
       <div class="job-top">
-        <span class="bento-chip ${progCls}">${escHtml(j.program || "SSW")}</span>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+          <span class="bento-chip ${progCls}">${escHtml(j.program || "SSW")}</span>
+          ${j.quota ? `<span class="job-quota">Kuota ${escHtml(j.quota)}</span>` : ""}
+        </div>
         <span class="status-pill ${statusCls}">${isOpen ? "Buka" : "Tutup"}</span>
       </div>
       <h3>${escHtml(j.title)}</h3>
       <div class="job-meta">
         ${j.sector ? `<span><strong>Bidang:</strong> ${escHtml(j.sector)}</span>` : ""}
         ${j.location ? `<span><strong>Lokasi:</strong> ${escHtml(j.location)}</span>` : ""}
-        ${j.salary ? `<span><strong>Estimasi:</strong> ${escHtml(j.salary)}</span>` : ""}
+        ${j.salary ? `<span><strong>Gaji pokok:</strong> ${escHtml(j.salary)}</span>` : ""}
       </div>
-      ${j.note ? `<p class="job-note">${escHtml(j.note)}</p>` : ""}
+      ${j.note ? `<p class="job-note job-highlight">${escHtml(j.note)}</p>` : ""}
+      ${detailsHtml}
       <div class="job-foot">
         <small>${escHtml(j.deadline || "")}</small>
-        <a href="https://wa.me/${JIC_UPDATES_CONFIG.waNumber}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="mini-link">Tanya WA →</a>
+        <a href="https://wa.me/${JIC_UPDATES_CONFIG.waNumber}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="mini-link">Daftar / Tanya WA →</a>
       </div>
     </article>
   `;
@@ -4015,7 +4394,7 @@ function renderNewsCard(n) {
   const news = Array.isArray(data.news) ? data.news : [];
 
   if (homeJobsEl) {
-    const openFirst = [...jobs].sort((a, b) => (a.status === "Buka" ? -1 : 1) - (b.status === "Buka" ? -1 : 1));
+    const openFirst = [...jobs].sort((a, b) => (String(a.status).toLowerCase() === "buka" ? -1 : 1) - (String(b.status).toLowerCase() === "buka" ? -1 : 1));
     homeJobsEl.innerHTML = openFirst.slice(0, 2).map(renderJobCard).join("") ||
       `<div class="empty-update">Belum ada lowongan aktif. Cek lagi nanti atau konsultasi via WhatsApp.</div>`;
   }
@@ -4029,7 +4408,9 @@ function renderNewsCard(n) {
       const filtered = jobs.filter((j) => {
         if (filter === "all") return true;
         if (filter === "tutup") return String(j.status).toLowerCase() !== "buka";
-        return String(j.program).toLowerCase().includes(filter);
+        const p = String(j.program).toLowerCase();
+        if (filter === "magang") return p.includes("magang") || p.includes("ikusei");
+        return p.includes(filter);
       });
       allJobsEl.innerHTML = filtered.map(renderJobCard).join("") ||
         `<div class="empty-update">Tidak ada lowongan pada kategori ini.</div>`;
